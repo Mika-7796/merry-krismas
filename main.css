@@ -5,10 +5,20 @@ background-color: #009285;
 color: white;
 text-align: center;
 min-height: 100vh;
-
+background-image: url('bg4.png');
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center center;
+background-attachment: fixed;
 
 }
 
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
 
 h1 {
     font-family: "Mountains of Christmas", serif;
