@@ -31,7 +31,7 @@ p {
  
 #treeImg {
     display: block;
-    width: 1900px;
+    width: 800px;
     max-width: 80vw;
     height: auto;
 }
@@ -65,4 +65,33 @@ p {
  
 #tree.placing .gift {
     pointer-events: none;
+}
+
+
+#picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+
+}
+
+#picker input {
+    position: absolute;
+    opacity: 0;
+}
+
+#picker img {
+    width: 100px;
+    height: 100px;
+    padding: 4px;
+    object-fit: contain;
+    border: 3px solid transparent;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#picker input:checked + img {
+    border-color: rgb(0, 201, 194);
+    background: #f0fcff;
+
 }
